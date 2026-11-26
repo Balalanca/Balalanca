@@ -2,35 +2,35 @@
 
 BSc in Artificial Intelligence — University of Pavia
 
-My primary interests are mathematics and theoretical physics, particularly the mathematical foundations of quantum mechanics, statistical mechanics and complex physical systems.
+My primary interests are mathematics and theoretical physics, particularly quantum mechanics, statistical mechanics and the mathematical description of complex systems.
 
-I am interested in understanding how mathematical structures describe physical phenomena, how collective behaviour emerges from microscopic interactions, and how analytical and numerical methods can be used to investigate these questions.
+I am interested in the interplay between analytical theory, numerical experimentation and the emergence of collective phenomena.
 
 ## Academic Interests
 
-- Mathematical physics
-- Quantum mechanics and quantum information theory
-- Statistical mechanics and many-body physics
+- Mathematical and theoretical physics
+- Quantum mechanics and quantum information
+- Statistical mechanics and many-body systems
 - Probability theory and stochastic processes
 - Numerical analysis and inverse problems
+- Nonlinear dynamical systems
 
 ## Selected Projects
 
-| Project | Focus |
+| Project | Research Focus |
 |---|---|
-| [Qudiv](https://github.com/Balalanca/Qudiv) | Higher-dimensional quantum systems and circuit simulation in C++. |
-| [Spectral Regularization](https://github.com/Balalanca/Spectral-Regularization) | Inverse problems, Fourier analysis and regularization methods. |
-| [Stochastic Processes](https://github.com/Balalanca/Stochastic-Processes) | Random walks, statistical scaling and financial time series. |
-| [Computational Physics](https://github.com/Balalanca/Computational-Physics) | Statistical mechanics, critical phenomena, chaos and associative memory models. |
+| [Computational Physics](https://github.com/Balalanca/Computational-Physics) | Critical phenomena, finite-size scaling, fractal geometry, magnetic avalanches, chaos and associative memory. |
+| [Spectral Regularization](https://github.com/Balalanca/Spectral-Regularization) | Ill-posed inverse problems, Fourier-domain reconstruction, Tikhonov regularization and bias–variance analysis. |
+| [Stochastic Processes](https://github.com/Balalanca/Stochastic-Processes) | Random walk recurrence, Monte Carlo sampling, self-avoiding walks and statistical scaling. |
+| [Stochastic Neural Dynamics](https://github.com/Balalanca/Stochastic-Neural-Dynamics) | Integrate-and-fire models, stochastic differential dynamics, Poisson processes and synaptic conductance. |
+| [Qudiv](https://github.com/Balalanca/Qudiv) | C++ simulation framework for higher-dimensional quantum systems, currently under development. |
 
 ## Education
 
 **Bachelor's degree in Artificial Intelligence — University of Pavia**
 
-Undergraduate thesis:
-
-*Generalized Superdense Coding in Higher-Dimensional and Multipartite Quantum Systems*
+Thesis: *Generalized Superdense Coding in Higher-Dimensional and Multipartite Quantum Systems*
 
 ## Computational Tools
 
-Python, C++, NumPy, SciPy, Qiskit, Pandas, Matplotlib and Git.
+Python · C++ · NumPy · SciPy · Qiskit · Pandas · Matplotlib · Git
